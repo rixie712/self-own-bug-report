@@ -13,6 +13,9 @@ LINE = (
 
 
 def main() -> None:
+    # Guard edit in the submit session: keep the three clicks and the
+    # typed DELETE, which are what make the reporter obviously at fault.
+    assert LINE == LINE.strip() and "three times" in LINE and "DELETE" in LINE
     assert "\n" not in LINE and len(LINE) <= 280, len(LINE)
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as fh:
