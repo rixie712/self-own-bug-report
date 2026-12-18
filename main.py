@@ -1,4 +1,4 @@
-"""Self-Incriminating Bug Lines entry, first draft after team review.
+"""Self-Incriminating Bug Lines entry, revised after team review.
 
 The reporter must be obviously at fault in one breath: three discard
 clicks plus typing DELETE leaves nobody else to blame.
